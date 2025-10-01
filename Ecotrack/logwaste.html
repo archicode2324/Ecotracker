@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EcoTrack Sustainability App</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body>
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-[#f8fbf8] group/design-root overflow-x-hidden" style='font-family: Inter, "Noto Sans", sans-serif;'>
+<div class="flex items-center bg-[#f8fbf8] p-4 pb-2 justify-between">
+<div class="flex size-12 shrink-0 items-center text-[#0e1b0f]">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="flex-1 text-center text-lg font-bold leading-tight tracking-[-0.015em] text-[#0e1b0f]">Log Your Waste &amp; Recycling</h2>
+<div class="flex size-12 shrink-0 items-center"></div>
+</div>
+<div class="pb-3">
+<div class="flex border-b border-[#d1e6d1] px-4 justify-between">
+<a class="flex flex-1 flex-col items-center justify-center border-b-[3px] border-b-[#20df26] pb-[13px] pt-4 text-[#0e1b0f]" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em] text-[#0e1b0f]">Plastics</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center border-b-[3px] border-b-transparent pb-[13px] pt-4 text-[#509553]" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em] text-[#509553]">Paper</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center border-b-[3px] border-b-transparent pb-[13px] pt-4 text-[#509553]" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em] text-[#509553]">Organic</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center border-b-[3px] border-b-transparent pb-[13px] pt-4 text-[#509553]" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em] text-[#509553]">Glass</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center border-b-[3px] border-b-transparent pb-[13px] pt-4 text-[#509553]" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em] text-[#509553]">Other</p>
+</a>
+</div>
+</div>
+<div class="flex flex-col items-center justify-center pt-8">
+<h1 class="text-[64px] font-bold leading-tight tracking-light text-[#0e1b0f]">250</h1>
+<div class="flex px-4 py-1">
+<div class="group flex-1">
+<p class="flex h-11 items-center justify-center truncate px-4 text-center text-sm font-bold leading-normal tracking-[0.015em] text-[#afd4b1] group-[:first-child]:rounded-l-lg group-[:last-child]:rounded-r-lg">
+                items
+            </p>
+<p class="flex h-11 items-center justify-center truncate bg-[#e8f3e8] px-4 text-center text-sm font-bold leading-normal tracking-[0.015em] text-[#0e1b0f] group-[:first-child]:rounded-l-lg group-[:last-child]:rounded-r-lg">
+                grams
+            </p>
+<p class="flex h-11 items-center justify-center truncate px-4 text-center text-sm font-bold leading-normal tracking-[0.015em] text-[#afd4b1] group-[:first-child]:rounded-l-lg group-[:last-child]:rounded-r-lg">
+                kg
+            </p>
+</div>
+</div>
+</div>
+<div class="px-4 pt-6 pb-2">
+<div class="flex flex-wrap gap-3">
+<button class="rounded-full border border-[#20df26] bg-[#e8f3e8] px-4 py-2 text-sm font-medium text-[#0e1b0f]">Bottles</button>
+<button class="rounded-full border border-[#d1e6d1] bg-transparent px-4 py-2 text-sm font-medium text-[#509553]">Bags</button>
+<button class="rounded-full border border-[#d1e6d1] bg-transparent px-4 py-2 text-sm font-medium text-[#509553]">Containers</button>
+<button class="rounded-full border border-[#d1e6d1] bg-transparent px-4 py-2 text-sm font-medium text-[#509553]">Packaging</button>
+<button class="rounded-full border border-[#d1e6d1] bg-transparent px-4 py-2 text-sm font-medium text-[#509553]">Other</button>
+</div>
+</div>
+<div class="flex-grow"></div>
+<div class="flex flex-col gap-3 p-4">
+<div class="flex justify-between gap-6">
+<p class="text-base font-medium leading-normal text-[#0e1b0f]">Daily Plastic Goal</p>
+<p class="text-sm font-normal leading-normal text-[#0e1b0f]">250g / 500g</p>
+</div>
+<div class="rounded bg-[#d1e6d1]">
+<div class="h-2 rounded bg-[#20df26]" style="width: 50%;"></div>
+</div>
+</div>
+<div class="sticky bottom-0 bg-[#f8fbf8] p-4">
+<button class="w-full rounded-xl bg-[#20df26] py-4 text-center text-base font-bold text-white">Log Waste</button>
+<div class="flex justify-center pt-4">
+<a class="text-sm font-medium text-[#509553] underline" href="#">View History</a>
+</div>
+</div>
+</div>
+</body></html>
